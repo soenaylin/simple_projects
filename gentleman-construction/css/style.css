@@ -1,0 +1,13 @@
+@import "partial/navbar.css";
+@import "partial/variable.css";
+@import "partial/global.css";
+@import "partial/common.css";
+@import "partial/header.css";
+@import "partial/about-our-company-section.css";
+@import "partial/what-we-do.css";
+@import "partial/have-a-large-project.css";
+@import "partial/core-team.css";
+@import "partial/join-our-team.css";
+@import "partial/testimonials-and-our-partners.css";
+@import "partial/contact.css";
+@import "partial/footer.css";

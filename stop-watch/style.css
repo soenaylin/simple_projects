@@ -1,0 +1,41 @@
+body {
+    background-color: #343a40;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* .timmerContainer {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+} */
+
+.stopWatch {
+    color: #d0c529;
+    font-size: 200px;
+    font-weight: bold;
+    line-height: 180px;
+    margin-top: 50px;
+}
+
+.smallTimmer {
+    color: #d0c529;
+    font-size: 16px;
+    margin-left: 765px;
+    margin-bottom: 50px;
+    /* display: flex;
+    flex-direction: row; */
+}
+
+.planeBox {
+    width: 100%;
+    height: 100%;
+}
+
+button {
+    margin: 10px;
+}

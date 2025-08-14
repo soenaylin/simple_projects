@@ -1,0 +1,200 @@
+.about-our-company-section {
+    width: 100%;
+    margin-top: 6rem;
+    margin-bottom: 6rem;
+}
+
+.about-our-company-container {
+    width: 1170px;
+    margin: 0 auto;
+}
+
+.about-our-company-container .about-our-title .about-title {
+    font-size: 2.6rem;
+    font-weight: 700;
+}
+
+.about-our-company-container .about-our-title .short-line {
+    width: 10rem;
+    height: 0.4rem;
+    background-color: var(--button-main-color);
+    margin-top: 1.5rem;
+    margin-bottom: 4.1rem;
+}
+
+.about-our-card-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 3rem;
+}
+
+.about-our-card {
+    width: 37rem;
+    height: 48rem;
+    transition: 0.3s;
+}
+
+.about-our-card:hover {
+    transform: scale(1.015);
+    background-color: #f5f5f5;
+    /* border-right: 1ps solid black; */
+    /* border-bottom: 1px solid black; */
+    /* box-shadow: 5 5 10px rgba(0, 0, 0, 0.3); */
+}
+
+.img-container {
+    width: 37rem;
+    height: 25rem;
+    overflow: hidden;
+}
+
+/* .about-our-card .img-container img   { */
+    /* width: 39.3rem; */
+    /* object-fit: cover; */
+    /* left: 112px; */
+    /* object-position: 45% -8%; */
+/* } */
+
+.about-our-card .img-container #about-our-img1 {
+    width: 39.3rem;
+    transform: translate(-23px, -274px);
+}
+
+.about-our-card .img-container #about-our-img2 {
+    width: 37.6rem;
+    transform: translate(-5px, 0);
+}
+
+.about-our-card .img-container #about-our-img3 {
+    width: 37.6rem;
+    transform: translate(-1px, 0);
+}
+
+.about-our-card div .card-body {
+    height: 14.5rem;
+    margin-bottom: 2rem;
+}
+
+.about-our-card .card-body .about-our-title {
+    font-size: 2rem;
+    font-weight: 600;
+    margin-top: 2.5rem;
+    margin-bottom: 2rem;
+}
+
+.about-our-card .card-body .about-our-para {
+    font-size: 1.4rem;
+    line-height: 2.1rem;
+}
+
+.about-our-card div .about-our-btn {
+    font-size: 1.4rem;
+    display: block;
+    align-items: center;
+    text-align: center;
+    line-height: 3.6rem;
+    width: 12rem;
+    height: 3.6rem;
+    background-color: var(--button-main-color);
+    color: #fff;
+    transition: 0.3s;
+}
+
+.about-our-company-section .about-our-card-container .about-our-card div .about-our-btn:hover {
+    background-color: #fff;
+    color: var(--button-main-color);
+    border: 1px solid var(--button-main-color);
+}
+
+@media (max-width: 1250px) {
+    .about-our-company-section {
+        width: 100%;
+    }
+
+    .about-our-company-container {
+        width: 100%;
+    }
+
+    .about-our-company-section .about-our-company-container {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .about-our-company-section .about-our-company-container .about-our-title-main {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .about-our-card-container {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 4rem;
+    }
+}
+
+@media (max-width: 991px) {
+    /* .about-our-company-section {
+        width: 100%;
+    }
+
+    .about-our-company-container {
+        width: 100%;
+    }
+
+    .about-our-card-container {
+        width: 100%;
+    }
+
+    .about-our-company-section .about-our-company-container .about-our-title {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .about-our-company-section .about-our-company-container .about-our-card-container {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    } */
+}
+
+@media (max-width: 830px) {
+    .about-our-card-container {
+        gap: 2rem;
+    }
+}
+
+@media (max-width: 775px) {
+    .about-our-company-section .about-our-card-container .about-our-card .card-body .about-our-title {
+        text-align: center;
+    }
+
+    .about-our-company-section .about-our-card-container .about-our-card .card-body .about-our-para {
+        text-align: center;
+    }
+
+    .about-our-company-section .about-our-card-container .about-our-card  div .card-btn-container {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .about-our-company-section .about-our-company-container .about-our-title-main {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .about-our-company-section .about-our-company-container .about-our-card-container {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+}
+
+@media (max-width: 500px) {
+
+}

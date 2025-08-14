@@ -1,0 +1,215 @@
+/* .container {
+  width: 1170px;
+  margin: 0 auto;
+} */
+
+.header {
+  width: 100%;
+  height: 85rem;
+  background-image: url("../../img/welcome-background.jpg");
+  background-size: cover;
+  background-position-y: 56%;
+
+  /* position: relative; */
+}
+
+.welcome-text-section {
+  position: absolute;
+  top: 20.9rem;
+  left: 13.6rem;
+}
+
+.welcome-text-container .large-building-text {
+  font-size: 6.5rem;
+  text-transform: uppercase;
+  font-weight: 400;
+  width: 80rem;
+}
+
+.welcome-text-container .large-building-paragraph {
+  font-size: 1.8rem;
+  font-weight: normal;
+  width: 46.8rem;
+  margin-top: 3rem;
+  margin-bottom: 3rem;
+}
+
+.welcome-text-container .wel-aboutUs,
+.wel-contactUs {
+  width: 17rem;
+  height: 5rem;
+  font-size: 1.8rem;
+  border: 0 none;
+  color: var(--button-main-color);
+
+  transition: all 0.5s;
+}
+
+.welcome-text-container .wel-aboutUs {
+  margin-right: 3rem;
+  background-color: var(--button-main-color);
+  color: #fff;
+}
+
+.welcome-text-container .wel-contactUs {
+  background-color: #fff;
+}
+
+.welcome-text-container .wel-aboutUs:hover {
+  background-color: #fff;
+  color: var(--button-main-color);
+}
+
+.welcome-text-container .wel-contactUs:hover {
+  background-color: var(--button-main-color);
+  color: #fff;
+}
+
+@media (max-width: 991px) {
+  .header {
+    width: 100%;
+  }
+
+  .welcome-text-container .large-building-text {
+    font-size: 4.5rem;
+    width: 60rem;
+  }
+
+  .welcome-text-container .large-building-paragraph {
+    font-size: 1.6rem;
+  }
+
+  .welcome-text-container .wel-aboutUs,
+  .wel-contactUs {
+    width: 14rem;
+    height: 4rem;
+    font-size: 1.6rem;
+  }
+
+  .welcome-text-section {
+    width: 500px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+}
+
+@media (max-width: 768px) {
+  .welcome-text-section {
+    left: 8.6rem;
+  }
+
+  .welcome-text-container .large-building-text {
+    font-size: 3.8rem;
+    width: 43rem;
+  }
+
+  .welcome-text-container .large-building-paragraph {
+    width: 44.8rem;
+  }
+
+  .welcome-text-section {
+    max-width: 450px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+}
+
+@media (max-width: 600px) {
+  .header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .welcome-text-section {
+    position: static;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+
+  .welcome-text-section .welcome-text-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding-bottom: 320px;
+  }
+
+  .welcome-text-container .large-building-text {
+    font-size: 3.8rem;
+    width: 43rem;
+    text-align: center;
+  }
+
+  .welcome-text-container .large-building-paragraph {
+    font-size: 1.4rem;
+    text-align: center;
+    width: 315px;
+    margin-top: 1rem;
+  }
+
+  .welcome-text-container .wel-aboutUs,
+  .wel-contactUs {
+    width: 12rem;
+    height: 3rem;
+    font-size: 1.4rem;
+  }
+
+  .welcome-text-section {
+    width: 350px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+}
+
+@media (max-width: 500px) {
+  /* .header {
+        display: flex;
+        justify-content: center;
+    } */
+
+  .welcome-text-section {
+    position: static;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+
+  .welcome-text-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+  }
+
+  .welcome-text-container .large-building-text {
+    font-size: 2.8rem;
+    width: 32rem;
+    text-align: center;
+  }
+
+  .welcome-text-container .large-building-paragraph {
+    font-size: 1.4rem;
+    text-align: center;
+    width: 315px;
+  }
+
+  .welcome-text-container .wel-aboutUs,
+  .wel-contactUs {
+    width: 12rem;
+    height: 3rem;
+    font-size: 1.4rem;
+  }
+
+  .welcome-text-section {
+    width: 350px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+}

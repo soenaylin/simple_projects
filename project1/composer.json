@@ -1,0 +1,18 @@
+{
+    "name": "asus/project",
+    "authors": [
+        {
+            "name": "Soe Nay Lin",
+            "email": "soenaylin.g@gmail.com"
+        }
+    ],
+    "require": {
+        "fakerphp/faker": "^1.20"
+    },
+    "autoload": {
+        "psr-4": {
+            "Helpers\\": "_classes/Helpers/",
+            "Libs\\": "_classes/Libs/"
+        }
+    }
+}

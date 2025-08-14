@@ -1,0 +1,48 @@
+body {
+    background-color: #343a40;
+}
+
+/* .container {
+    height: 100%;
+    display: flex;
+    justify-content: center;
+} */
+
+.textInputContainer {
+    margin-top: 70px;
+    width: 50%;
+}
+
+.commentParentContainer {
+    width: 80%;
+    height: 500px;
+    margin: 0 auto;
+    padding: 10px;
+    background-color: #bca6a6;
+    overflow: scroll;
+}
+
+/* .spanContainer { */
+    /* display: flex; */
+    /* justify-content: center; */
+    /* align-items: center; */
+/* } */
+
+.parent {
+    width: 100%;
+    position: fixed;
+    display: flex;
+    justify-content: center;
+    background-color: #28A745;
+    transition: bottom 0.4s ease-in-out;
+}
+
+.toastAlertContainer {
+    display: flex;
+    align-items: center;
+    padding: 10px;
+}
+
+.toastAlertText {
+    margin-right: 10px;
+}

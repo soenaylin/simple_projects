@@ -1,0 +1,177 @@
+.navbar {
+  /* height: 85rem;
+    background-image: url("../../img/welcome-background.jpg");
+    background-size: auto;
+    background-position-y: 56%;
+    overflow: hidden; */
+
+  background-color: var(--primary-background-color);
+  backface-visibility: visible;
+  position: sticky;
+  top: 0;
+  z-index: 999999999999;
+  width: 100%;
+}
+
+/* .navbar-underline-container {
+  background-color: none;
+} */
+
+.logo {
+  width: 8rem;
+  cursor: pointer;
+  /* height: 3.6rem; */
+}
+
+/* Humbager toggler bar */
+.toggle {
+  /* color: #fff; */
+  font-size: 2.4rem;
+  cursor: pointer;
+  display: none;
+  /* z-index: 999; */
+  /* z-index: 999999999999999999999; */
+}
+
+/* .navbar-container { */
+/* background-color: var(--navbar-bg-color); */
+/* background-color: #FFD5BC; */
+/* position: fixed;
+    top: 0;
+    left: 0; */
+/* } */
+
+.menu {
+  max-width: 1170px;
+  margin: 0 auto;
+  padding: 1.7rem 3rem;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+nav {
+  transition: left 0.5s ease-in-out;
+}
+
+nav ul {
+  /* background-color: var(--navbar-bg-color); */
+
+  /* position: static; */
+  height: auto;
+  /* position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100vh; */
+
+  display: flex;
+  flex-direction: row;
+  gap: 5rem;
+  /* flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 5rem; */
+}
+
+nav ul li a {
+  color: var(--main-text-color);
+  text-transform: uppercase;
+  font-size: 1.8rem;
+  transition: 0.3s;
+}
+
+nav ul li a:hover {
+  color: var(--button-main-color);
+}
+
+.underline {
+  /* width: 1270px; */
+  width: 100%;
+  height: 1px;
+  background-color: var(--main-text-color);
+  /* margin: 0 auto; */
+}
+
+.close {
+  display: none;
+  cursor: pointer;
+}
+
+.hide {
+  display: none;
+}
+
+.open {
+  display: block;
+}
+
+.active {
+  left: 0;
+}
+
+@media (max-width: 991px) {
+  html {
+    font-size: 55%;
+  }
+
+  menu {
+    justify-content: none;
+  }
+
+  nav ul {
+    gap: 2rem;
+  }
+
+  nav ul li a {
+    font-size: 1.4rem;
+  }
+
+  #logo {
+    z-index: 9999999;
+  }
+}
+
+@media (max-width: 768px) {
+  .toggle {
+    display: inline-block;
+    cursor: pointer;
+  }
+
+  nav {
+    background-color: var(--navbar-secondary-bg-color);
+    position: fixed;
+    top: 0;
+    left: 100%;
+    width: 100%;
+    height: 100vh;
+    color: var(--brand-color);
+    padding: 25px;
+  }
+
+  nav ul {
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 5rem;
+    padding-top: 200px;
+  }
+
+  .close {
+    display: block;
+    margin-left: auto;
+    /* z-index: 9999999999999999999999; */
+  }
+}
+
+@media (max-width: 450px) {
+  html {
+    font-size: 50%;
+  }
+
+  .close {
+    margin-left: auto;
+    z-index: 99999999999999999999999999999;
+  }
+}

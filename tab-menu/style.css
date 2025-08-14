@@ -1,0 +1,51 @@
+body {
+    background-color: #2d3f50;
+    font-family: "Poppins";
+    margin: 0;
+    padding: 0;
+}
+
+/* .container {
+    margin-top: 100px;
+    margin-left: 200px;
+} */
+
+.tabMenus {
+    position: relative;
+}
+
+ul {
+    margin: 0;
+    padding: 0;
+}
+
+li {
+    list-style: none;
+    color: #fff;
+    display: inline-block;
+    background-color: #cb2b2b;
+    padding: 10px 20px;
+    user-select: none;
+    cursor: pointer;
+}
+
+.slider {
+    height: 2px;
+    background-color: #5c89a5;
+    border-radius: 5px;
+    margin-bottom: 5px;
+    transition: transform 0.4s ease-in-out;
+}
+
+.homePage {
+    width: 100%;
+    height: 100vh;
+    background-color: #708fa2;
+    /* display: none; */
+    opacity: 0;
+}
+
+.showHomePage {
+    /* display: block; */
+    opacity: 1;
+}

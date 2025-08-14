@@ -1,0 +1,13 @@
+{
+	"folders": [
+		{
+			"path": "../stop-watch"
+		},
+		{
+			"path": "."
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "music-player"
+	}
+}

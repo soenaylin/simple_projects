@@ -1,0 +1,74 @@
+body {
+    background-color: #343a40;
+    font-family: "Poppins";
+}
+
+.container {
+    margin-top: 100px;
+    max-width: 600px;
+}
+
+.resultContainer {
+    background-color: #fff;
+}
+
+.autoCompleteInput {
+    border-bottom-left-radius: 0;
+    border-bottom-right-radius: 0;
+}
+
+.productItemContainer {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 10px;
+    height: 50px;
+    border-bottom: 1px solid lightGray;
+}
+
+.productName {
+    font-size: 14px;
+    width: 80%;
+}
+
+.productImage {
+    height: 80%;
+}
+
+.itemContainer {
+    display: none;
+}
+
+.showItemContainer {
+    display: block;
+    max-width: 600px;
+    background-color: #FFFFFF;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 30px 10px;
+    gap: 10px;
+    margin: 15px auto;
+    border: 1px solid black;
+    border-radius: 5px;
+}
+
+.itemImage {
+    max-width: 250px;
+}
+
+.itemTitle {
+    font-size: 25px;
+    font-weight: 500;
+    max-width: 550px;
+    text-align: center;
+}
+
+.itemDiscription {
+    max-width: 550px;
+    font-size: 14px;
+    text-align: center;
+} 
